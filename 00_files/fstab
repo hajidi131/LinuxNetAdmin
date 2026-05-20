@@ -1,0 +1,23 @@
+
+#
+# /etc/fstab
+# Created by anaconda on Mon Apr 13 03:09:21 2026
+#
+# Accessible filesystems, by reference, are maintained under '/dev/disk/'.
+# See man pages fstab(5), findfs(8), mount(8) and/or blkid(8) for more info.
+#
+# After editing this file, run 'systemctl daemon-reload' to update systemd
+# units generated from this file.
+#
+/dev/mapper/cs-root     /                       xfs     defaults        0 0
+UUID=1336b867-02b9-4451-862f-fc1622d55422 /boot                   xfs     defaults        0 0
+/dev/mapper/cs-home     /home                   xfs     defaults        0 0
+/dev/mapper/cs-swap     none                    swap    defaults        0 0
+#UUID=9e778079-15d9-47a7-9d75-a76205214010 /testmount ext4 defaults 0 2
+#UUID=7216ee01-8fd2-48b5-9632-bd849e9aba13 /mnt/server ext4 defaults 0 2
+#/dev/vg1/stripelv /stripelv ext4 defaults 0 2 
+#(4) RAID configuration
+#UUID=4a664ca2-d8e6-4170-9570-be7b6243fb71 /raid0 xfs defaults 0 0 #/dev/md0
+#UUID=41cd94bc-c1c2-4f41-a19f-a0b59ddd5476 /raid1 xfs defaults 0 0 #/dev/md1
+#UUID=f5dd1cbc-aa2c-4c7d-b544-b8f22be870c8 /raid5 xfs defaults 0 0 #/dev/md5
+
